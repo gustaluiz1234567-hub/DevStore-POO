@@ -1,0 +1,6 @@
+E;1001;Notebook Gamer;4500.0;5;24
+E;1002;Smartphone X;2500.0;10;12
+E;1003;Fone Bluetooth;300.0;25;6
+V;2001;Camiseta Dev;79.9;40;M;Algodao;10.0
+V;2002;Jaqueta Jeans;249.9;12;G;Jeans;15.0
+V;2003;Moletom Java;159.9;20;GG;Poliester;0.0
